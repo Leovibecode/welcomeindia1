@@ -1,0 +1,1847 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome India | Indisches Restaurant in Wittlich</title>
+  <meta name="description"
+    content="Authentische indische Küche im Herzen von Wittlich. Genießen Sie traditionelle Gerichte, frische Zutaten und herzliche Atmosphäre bei Welcome India.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --clr-saffron: #FF6B00;
+      --clr-gold: #E8A838;
+      --clr-burgundy: #6B1A2A;
+      --clr-ivory: #FFF8EE;
+      --clr-dark: #1a0f0a;
+      --clr-light: #ffffff;
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Lato', sans-serif;
+      --transition: all 0.3s ease;
+      --shadow: 0 4px 20px rgba(107, 26, 42, 0.08);
+      --border-radius: 8px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--clr-ivory);
+      color: var(--clr-dark);
+      line-height: 1.6;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23e8a838' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: var(--font-heading);
+      color: var(--clr-burgundy);
+      margin-bottom: 1rem;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 2rem;
+      border-radius: var(--border-radius);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: var(--transition);
+      border: 2px solid transparent;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--clr-saffron);
+      color: var(--clr-light);
+    }
+
+    .btn-primary:hover {
+      background-color: #e55e00;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(255, 107, 0, 0.4);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border-color: var(--clr-gold);
+      color: var(--clr-light);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--clr-gold);
+      color: var(--clr-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-burgundy {
+      background-color: var(--clr-burgundy);
+      color: var(--clr-ivory);
+    }
+
+    .btn-burgundy:hover {
+      background-color: #52121e;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(107, 26, 42, 0.4);
+    }
+
+    section {
+      padding: 5rem 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 3rem;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 3px;
+      background-color: var(--clr-saffron);
+      margin: 1rem auto 0;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: rgba(255, 248, 238, 0.95);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      transition: var(--transition);
+      padding: 1rem 0;
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--clr-burgundy);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo svg {
+      width: 32px;
+      height: 32px;
+      fill: var(--clr-saffron);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .nav-links a:not(.btn) {
+      font-weight: 700;
+      color: var(--clr-burgundy);
+      position: relative;
+    }
+
+    .nav-links a:not(.btn)::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--clr-saffron);
+      transition: var(--transition);
+    }
+
+    .nav-links a:not(.btn):hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: var(--clr-burgundy);
+    }
+
+    .hero {
+      height: 100vh;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      background: linear-gradient(rgba(26, 15, 10, 0.7), rgba(26, 15, 10, 0.8)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      background-attachment: fixed;
+      color: var(--clr-light);
+      text-align: center;
+      padding-top: 80px;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      color: var(--clr-ivory);
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+      animation: fadeInUp 1s ease;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2.5rem;
+      color: #f0f0f0;
+      animation: fadeInUp 1s ease 0.2s;
+      animation-fill-mode: both;
+    }
+
+    .hero-btns {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      animation: fadeInUp 1s ease 0.4s;
+      animation-fill-mode: both;
+    }
+
+    .usp {
+      background-color: var(--clr-light);
+      margin-top: -60px;
+      position: relative;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow);
+      padding: 3rem 2rem;
+      z-index: 10;
+    }
+
+    .usp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      text-align: center;
+    }
+
+    .usp-card {
+      padding: 1.5rem;
+    }
+
+    .usp-icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 1.5rem;
+      background-color: rgba(232, 168, 56, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--clr-saffron);
+    }
+
+    .usp-icon svg {
+      width: 32px;
+      height: 32px;
+      fill: currentColor;
+    }
+
+    .usp-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    /* New Menu Styles */
+    .menu-nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-bottom: 3rem;
+      position: sticky;
+      top: 70px;
+      background-color: var(--clr-light);
+      padding: 1rem 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .filter-btn {
+      background: none;
+      border: 2px solid var(--clr-gold);
+      padding: 0.4rem 1rem;
+      border-radius: 30px;
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--clr-burgundy);
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .filter-btn:hover {
+      background-color: var(--clr-gold);
+      color: var(--clr-dark);
+    }
+
+    .menu-category {
+      margin-bottom: 4rem;
+      scroll-margin-top: 100px;
+    }
+
+    .menu-category h3 {
+      font-size: 2rem;
+      color: var(--clr-saffron);
+      border-bottom: 2px solid var(--clr-gold);
+      padding-bottom: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .menu-category-desc {
+      margin-bottom: 1.5rem;
+      font-style: italic;
+      color: #666;
+    }
+
+    .menu-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+    }
+
+    .menu-list-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .menu-item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px dotted #ccc;
+      margin-bottom: 0.5rem;
+    }
+
+    .menu-item-header h4 {
+      font-size: 1.15rem;
+      color: var(--clr-burgundy);
+      margin: 0;
+      background: var(--clr-light);
+      padding-right: 0.5rem;
+    }
+
+    .price {
+      font-weight: bold;
+      color: var(--clr-dark);
+      background: var(--clr-light);
+      padding-left: 0.5rem;
+      white-space: nowrap;
+    }
+
+    .menu-list-item p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: 0;
+    }
+
+    .about {
+      background-color: rgba(107, 26, 42, 0.03);
+    }
+
+    .about-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .about-img {
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .about-img::before {
+      content: '';
+      position: absolute;
+      top: -20px;
+      left: -20px;
+      width: 100px;
+      height: 100px;
+      background-color: var(--clr-gold);
+      z-index: -1;
+      border-radius: var(--border-radius);
+    }
+
+    .about-text p {
+      margin-bottom: 1.5rem;
+      font-size: 1.1rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      cursor: pointer;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(107, 26, 42, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .gallery-overlay svg {
+      width: 48px;
+      height: 48px;
+      fill: var(--clr-light);
+      transform: scale(0);
+      transition: transform 0.4s ease 0.1s;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-item:hover .gallery-overlay svg {
+      transform: scale(1);
+    }
+
+    .contact-reservation {
+      background-color: var(--clr-light);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 4rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .reservation-form {
+      background-color: var(--clr-ivory);
+      padding: 2.5rem;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow);
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: var(--clr-burgundy);
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      background-color: var(--clr-light);
+      transition: border-color 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--clr-saffron);
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .info-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .info-icon {
+      color: var(--clr-saffron);
+      flex-shrink: 0;
+    }
+
+    .info-icon svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    .map-container {
+      margin-top: auto;
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      height: 250px;
+    }
+
+    footer {
+      background-color: var(--clr-burgundy);
+      color: var(--clr-light);
+      padding: 4rem 0 1.5rem;
+      text-align: center;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-logo {
+      color: var(--clr-gold);
+    }
+
+    .footer-logo svg {
+      fill: var(--clr-gold);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .footer-links a:hover {
+      color: var(--clr-saffron);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .social-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      transition: var(--transition);
+    }
+
+    .social-links a:hover {
+      background-color: var(--clr-saffron);
+      transform: translateY(-3px);
+    }
+
+    .social-links svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .copyright {
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .mandala {
+      position: absolute;
+      opacity: 0.05;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    .fade-in-section {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+      will-change: opacity, visibility;
+    }
+
+    .fade-in-section.is-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (max-width: 1200px) {
+      .hero h1 {
+        font-size: 3rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background-color: var(--clr-ivory);
+        flex-direction: column;
+        align-items: center;
+        padding-top: 2rem;
+        transition: 0.4s ease-in-out;
+      }
+
+      .nav-links.nav-active {
+        left: 0;
+      }
+
+      .nav-links .btn {
+        margin-top: 1rem;
+        margin-left: 0 !important;
+      }
+    }
+
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+
+      .hero-btns {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .about-content,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .usp {
+        margin-top: 0;
+        border-radius: 0;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo"><svg viewBox="0 0 24 24">
+          <path
+            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z" />
+        </svg>Welcome India</a>
+      <button class="hamburger" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links">
+        <a href="#speisekarte">Speisekarte</a><a href="#ueber-uns">Über uns</a><a href="#galerie">Galerie</a><a
+          href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Willkommen bei Welcome India</h1>
+        <p>Authentische indische Küche im Herzen von Wittlich. Erleben Sie die Vielfalt der Gewürze und die herzliche
+          Gastfreundschaft Indiens in einem festlichen Ambiente.</p>
+        <div class="hero-btns"><a
+            href="#speisekarte" class="btn btn-outline">Speisekarte ansehen</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container fade-in-section">
+    <div class="usp">
+      <div class="usp-grid">
+        <div class="usp-card">
+          <div class="usp-icon"><svg viewBox="0 0 24 24">
+              <path d="M12 3L4 9v12h16V9l-8-6zm0 2.5l6 4.5v9H6v-9l6-4.5z" />
+            </svg></div>
+          <h3>Authentische Rezepte</h3>
+          <p>Traditionelle Gerichte, zubereitet nach original indischen Familienrezepten.</p>
+        </div>
+        <div class="usp-card">
+          <div class="usp-icon"><svg viewBox="0 0 24 24">
+              <path
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" />
+            </svg></div>
+          <h3>Frische Zutaten</h3>
+          <p>Wir verwenden nur die besten und frischesten Zutaten für vollen Geschmack.</p>
+        </div>
+        <div class="usp-card">
+          <div class="usp-icon"><svg viewBox="0 0 24 24">
+              <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg></div>
+          <h3>Herzliche Atmosphäre</h3>
+          <p>Genießen Sie Ihr Essen in einem warmen, festlichen Ambiente.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu Preview Section -->
+  <section id="speisekarte" style="padding-top: 3rem; background-color: var(--clr-light);">
+    <div class="container" style="position: relative; z-index: 1;">
+      <h2 class="section-title">Unsere Speisekarte</h2>
+
+      <div class="menu-nav-links">
+        <a href="#cat-pizza" class="filter-btn">Pizza</a>
+        <a href="#cat-salate" class="filter-btn">Salate</a>
+        <a href="#cat-vorspeisen" class="filter-btn">Vorspeisen</a>
+        <a href="#cat-tandoori" class="filter-btn">Tandoor Ofen</a>
+        <a href="#cat-haehnchen" class="filter-btn">Hähnchen</a>
+        <a href="#cat-lamm" class="filter-btn">Lamm</a>
+        <a href="#cat-fisch" class="filter-btn">Fisch</a>
+        <a href="#cat-beef" class="filter-btn">Beef</a>
+        <a href="#cat-biryani" class="filter-btn">Biryani</a>
+        <a href="#cat-vegan" class="filter-btn">Vegan</a>
+        <a href="#cat-vegetarisch" class="filter-btn">Vegetarisch</a>
+        <a href="#cat-brot" class="filter-btn">Brot</a>
+        <a href="#cat-beilagen" class="filter-btn">Beilagen</a>
+        <a href="#cat-kinder" class="filter-btn">Kinder</a>
+        <a href="#cat-desserts" class="filter-btn">Desserts</a>
+        <a href="#cat-lassis" class="filter-btn">Lassis</a>
+        <a href="#cat-getraenke" class="filter-btn">Getränke</a>
+      </div>
+
+      <!-- Pizza -->
+      <div class="menu-category" id="cat-pizza">
+        <h3>Pizza</h3>
+        <p class="menu-category-desc">Alle Pizza sind in gross 30cm erhältlich. Sie können zutaten auf Ihre wunsch
+          hinzufügen z.b. Mais, Champignons, Zwiebeln, Paprika, Knoblauch scharf oder etwas Sie nicht mögen können Sie
+          Einfach überspringen.</p>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Butter Chicken</h4><span class="price"></span>
+            </div>
+            <p>Mit Gegrilltes mariniertes Hähnchenfilet in einer Tomatensahne Soße verfeinert mit Butter</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Tikka Masala</h4><span class="price"></span>
+            </div>
+            <p>Gegrilltes mariniertes Hähnchenfilet in einer Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Tandoori Chicken</h4><span class="price"></span>
+            </div>
+            <p>mit gegrillt Hähnchen mit indischen Gewürz zwiebeln</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Lamm Seekh Kebab</h4><span class="price"></span>
+            </div>
+            <p>Lamm hackfleisch mit einer indischen Würzung gegrillt im tandoor ofen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Chicken Döner</h4><span class="price"></span>
+            </div>
+            <p>Hähnchen mit tomatensoße und hähnchen döner fleich</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Campagnola</h4><span class="price"></span>
+            </div>
+            <p>mit tomatensoße,chicken brust, brocolli und hollandaise soße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Paneer Tikka</h4><span class="price"></span>
+            </div>
+            <p>Indischer Weichkäse in einer currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza diavolo</h4><span class="price"></span>
+            </div>
+            <p>Pizza mit tomatensoße scharfe pepperoni paprikaschote zwiebeln Rindfleisch salami und knoblauch</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Garnelen</h4><span class="price"></span>
+            </div>
+            <p>Mit Garnelen Tomatensoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Tonno</h4><span class="price"></span>
+            </div>
+            <p>Mit Thunfisch tomatensoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Vegetarisch</h4><span class="price"></span>
+            </div>
+            <p>mit Tomatensoße paprika zwiebeln Broccolli Oliven</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Hawai</h4><span class="price"></span>
+            </div>
+            <p>mit Tomatensoße Schinken(Geflügel) und Ananas</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Schinken Geflügel</h4><span class="price"></span>
+            </div>
+            <p>Pizza mit Tomatensoße und schinken geflügel</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Salami</h4><span class="price"></span>
+            </div>
+            <p>Pizza mit Tomatensoße Mozzarella und Salami</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Pepperoni</h4><span class="price"></span>
+            </div>
+            <p>Pizza mit tomatensoße salami rind fleich mit pfeffer</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Margherita</h4><span class="price"></span>
+            </div>
+            <p>Pizza mit Tomatensoße und Mozerella</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Funghi</h4><span class="price"></span>
+            </div>
+            <p>Mit Tomatensoße, champignon, rindfleisch salami</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Royal Vegetarisch</h4><span class="price"></span>
+            </div>
+            <p>mit tomatensoße,zucchini, auberginen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Welcome India Special</h4><span class="price"></span>
+            </div>
+            <p>mit gegrillte Chicken weichkäse zwiebeln Paprika</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Salmone</h4><span class="price"></span>
+            </div>
+            <p>Mit Gegrillte Salmone spinat oliven knoblauch und creme fraiche</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza firecracker</h4><span class="price"></span>
+            </div>
+            <p>mit pepperoni salami, zwiebeln, paprika and scharf chili grün</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pizza Bruschetta</h4><span class="price"></span>
+            </div>
+            <p>mit Frischen Tomaten Zwiebeln basilikum oliven und mozerella</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Salate -->
+      <div class="menu-category" id="cat-salate">
+        <h3>Salate</h3>
+        <p class="menu-category-desc">Alle Salate werden mit Senfsauce zubereitet und mit Naan Brot serviert.</p>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Beilagensalat</h4><span class="price">4,50 €</span>
+            </div>
+            <p></p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Gemischter Salat</h4><span class="price">9,00 €</span>
+            </div>
+            <p>Gemischter Salat, Tomaten, Gurken, Paprika, Mais, Zwiebeln</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Tandoori Chicken Salat</h4><span class="price">13,50 €</span>
+            </div>
+            <p>Gemischter Salat mit gegrillten Hähnchenfilets aus dem Tandoor Ofen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Jhinga Salat</h4><span class="price">13,50 €</span>
+            </div>
+            <p>Gemischter Salat mit gegrillten Garnelen</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vorspeisen -->
+      <div class="menu-category" id="cat-vorspeisen">
+        <h3>Vorspeisen</h3>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Papadam</h4><span class="price">3,50 €</span>
+            </div>
+            <p>2 knusprig geröstete Papadam aus Linsenmehl mit 2 Dips</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Vegetarian Samosa</h4><span class="price">6,00 €</span>
+            </div>
+            <p>2 gebackene Teigtaschen mit Gemüsefüllung mit einem Dip</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Mix Vegetable Pakora</h4><span class="price">5,50 €</span>
+            </div>
+            <p>frittiertes Gemüse in Kichererbsenmehl mit einem Dip</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Aloo Pakora</h4><span class="price">5,50 €</span>
+            </div>
+            <p>frittierte Kartoffeln in Kichererbsenmehl mit einem Dip</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Paneer Pakora</h4><span class="price">5,50 €</span>
+            </div>
+            <p>frittierter indischer Weichkäse in Kichererbsenmehl mit einem Dip</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Onion Bhaji</h4><span class="price">6,50 €</span>
+            </div>
+            <p>frittierte Zwiebeln in Kichererbsenmehl mit einem Dip</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Pakora</h4><span class="price">7,00 €</span>
+            </div>
+            <p>frittiertes Hähnchenfilet in Kichererbsenmehl mit einem Dip</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Jhinga Pakora</h4><span class="price">8,00 €</span>
+            </div>
+            <p>frittierte Garnelen in Kichererbsenmehl mit einem Dip</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Fish Pakora</h4><span class="price">7,50 €</span>
+            </div>
+            <p>frittiertes Fischfilet in Kichererbsenmehl mit einem Dip</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tandoori -->
+      <div class="menu-category" id="cat-tandoori">
+        <h3>Spezialitäten aus dem Tandoor Ofen</h3>
+        <p class="menu-category-desc">Alle Gerichte werden mit Basmatireis und Soße serviert</p>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Tangari</h4><span class="price">15,50 €</span>
+            </div>
+            <p>in speziellem Tandoori Gewürz marinierte Hähnchenkeulen, gegrillt im Tandoor Ofen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Tikka</h4><span class="price">15,50 €</span>
+            </div>
+            <p>in speziellem Tandoori Gewürz marinierte Hähnchenfilets, gegrillt im Tandoor Ofen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Pudina Tikka</h4><span class="price">15,50 €</span>
+            </div>
+            <p>Hähnchenfilets mit einer indischen Würzung, mit Minze, Koriander und Knoblauch, gegrillt im Tandoor Ofen
+            </p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Malai Tikka</h4><span class="price">15,50 €</span>
+            </div>
+            <p>Hähnchenfilets mariniert mit einer indischen Würzung aus Ingwer, Knoblauch, Chili und Koriander, gegrillt
+              im Tandoor Ofen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Lamb Seek Kebab</h4><span class="price">17,50 €</span>
+            </div>
+            <p>Lammhackfleisch mit einer indischen Würzung, gegrillt im Tandoor Ofen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Fish Tikka</h4><span class="price">17,50 €</span>
+            </div>
+            <p>Fischfilet mariniert und gegrillt aus dem Tandoor Ofen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Jhinga Tikka</h4><span class="price">18,50 €</span>
+            </div>
+            <p>Garnelen mariniert und gegrillt aus dem Tandoor Ofen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Paneer Tikka</h4><span class="price">17,50 €</span>
+            </div>
+            <p>indischer Weichkäse mariniert und gegrillt aus dem Tandoor Ofen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Tandoori Mix</h4><span class="price">19,50 €</span>
+            </div>
+            <p>Grillteller mit Allem</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hähnchen -->
+      <div class="menu-category" id="cat-haehnchen">
+        <h3>Hähnchen Gerichte</h3>
+        <p class="menu-category-desc">Alle Gerichte werden mit Basmatireis serviert</p>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Curry</h4><span class="price">13,50 €</span>
+            </div>
+            <p>Hähnchen in einer würzig zubereiteten Currysoße mit frischem Ingwer, Knoblauch, Zwiebeln, Tomaten und
+              traditionellen indischen Gewürzen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Mango</h4><span class="price">14,50 €</span>
+            </div>
+            <p>Hähnchen in einer würzigen Mango-Curry-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Jalfrezi</h4><span class="price">15,00 €</span>
+            </div>
+            <p>Hähnchen in einer würzigen Currysoße mit frischen Tomaten, Paprika, Zwiebeln, Ingwer und Knoblauch
+              gebraten</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Pasander</h4><span class="price">15,50 €</span>
+            </div>
+            <p>Hähnchenroulade nach indischer Art mit einer Füllung aus Spinat, Rosinen, Cashewkernen und Käse in einer
+              Buttersoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Tikka Masala</h4><span class="price">15,50 €</span>
+            </div>
+            <p>gegrilltes mariniertes Hähnchenfilet in einer Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Butter Chicken</h4><span class="price">16,00 €</span>
+            </div>
+            <p>gegrilltes mariniertes Hähnchenfilet in einer Tomaten-Sahne Soße verfeinert mit Butter</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chili Chicken</h4><span class="price">15,50 €</span>
+            </div>
+            <p>frittiertes Hähnchen angebraten mit Tomaten, Zwiebeln und Paprika in einer Sojasoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Korma</h4><span class="price">16,00 €</span>
+            </div>
+            <p>Hähnchen mit Mandeln, Kokos, Cashew und Rosinen in einer süßlichen Curry-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Vindaloo</h4><span class="price">15,50 €</span>
+            </div>
+            <p>Hähnchen in einer sehr scharfen Soße mit Kartoffeln</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Karai</h4><span class="price">16,00 €</span>
+            </div>
+            <p>Hähnchen angebraten mit Tomaten, Paprika und Zwiebeln</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Kashmiri</h4><span class="price">16,00 €</span>
+            </div>
+            <p>Hähnchen mit Früchte Mix, Rosinen und Mandeln in einer süßen Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Madras</h4><span class="price">16,00 €</span>
+            </div>
+            <p>Hähnchen in einer scharf gewürzten Soße mit Ingwer und Chilis</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lamm -->
+      <div class="menu-category" id="cat-lamm">
+        <h3>Lamm Gerichte</h3>
+        <p class="menu-category-desc">Alle Gerichte werden mit Basmatireis serviert</p>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Lamm Curry</h4><span class="price">16,00 €</span>
+            </div>
+            <p>zartes Lammfleisch in einer mild zubereiteten Currysoße mit Ingwer, Knoblauch, Zwiebeln, Tomaten und
+              traditionellen indischen Gewürzen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Lamm Korma</h4><span class="price">17,00 €</span>
+            </div>
+            <p>zartes Lammfleisch in einer süßlichen Kokosnuss-Mandel Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Lamm Madras</h4><span class="price">17,00 €</span>
+            </div>
+            <p>zartes Lammfleisch in einer scharf gewürzten Soße mit Ingwer und Chilis</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Lamm Roghan Josh</h4><span class="price">17,00 €</span>
+            </div>
+            <p>zartes Lammfleisch nach indischer Art mit Knoblauch und Ingwer in einer pikanten Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Lamm Mango</h4><span class="price">17,00 €</span>
+            </div>
+            <p>zartes Lammfleisch nach indischer Art mit Mango-Curry-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Lamm Jalfrezi</h4><span class="price">17,00 €</span>
+            </div>
+            <p>zartes Lammfleisch in einer würzigen Currysoße mit frischen Tomaten, Paprika, Zwiebeln, Ingwer und
+              Knoblauch gebraten</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Lamm Vindaloo</h4><span class="price">17,00 €</span>
+            </div>
+            <p>zartes Lammfleisch in einer sehr scharfen Soße mit Kartoffeln</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fisch -->
+      <div class="menu-category" id="cat-fisch">
+        <h3>Fisch Gerichte</h3>
+        <p class="menu-category-desc">Alle Gerichte werden mit Basmatireis serviert</p>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Fish Curry</h4><span class="price">15,50 €</span>
+            </div>
+            <p>zartes Fischfilet in einer mild zubereiteten Currysoße mit Ingwer, Knoblauch, Zwiebeln, Tomaten und
+              traditionellen indischen Gewürzen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Fish Mango</h4><span class="price">16,00 €</span>
+            </div>
+            <p>zartes Fischfilet nach indischer Art in einer Mango-Curry-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Fish Madras</h4><span class="price">16,00 €</span>
+            </div>
+            <p>zartes Fischfilet nach indischer Art in einer scharf gewürzten Soße mit Ingwer und Chilis</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Fish Jalfrezi</h4><span class="price">16,00 €</span>
+            </div>
+            <p>zartes Fischfilet in einer würzigen Currysoße mit frischen Tomaten, Paprika, Zwiebeln, Ingwer und
+              Knoblauch gebraten</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Fish Sabzi</h4><span class="price">16,00 €</span>
+            </div>
+            <p>zartes Fischfilet nach indischer Art in einer pikanten Currysoße und verschiedenen Gemüsesorten</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beef -->
+      <div class="menu-category" id="cat-beef">
+        <h3>Beef</h3>
+        <p class="menu-category-desc">Alle Gerichte werden mit Basmatireis serviert</p>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Beef Curry</h4><span class="price">16,00 €</span>
+            </div>
+            <p>Rindfleisch in einer mild zubereiteten Currysoße mit Ingwer, Knoblauch, Zwiebeln, Tomaten und
+              traditionellen indischen Gewürzen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Beef Madras</h4><span class="price">17,00 €</span>
+            </div>
+            <p>Rindfleisch nach indischer Art in einer scharf gewürzten Soße mit Ingwer und Chilis</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Beef Jalfrezi</h4><span class="price">17,00 €</span>
+            </div>
+            <p>Rindfleisch in einer würzigen Currysoße mit frischen Tomaten, Paprika, Zwiebeln, Ingwer und Knoblauch
+              gebraten</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Beef Mango</h4><span class="price">17,00 €</span>
+            </div>
+            <p>Rindfleisch nach indischer Art in einer Mango-Curry-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Beef Sabzi</h4><span class="price">17,00 €</span>
+            </div>
+            <p>Rindfleisch nach indischer Art in einer pikanten Currysoße und verschiedenen Gemüsesorten</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Beef Korma</h4><span class="price">17,00 €</span>
+            </div>
+            <p>Rindfleisch in einer süßlichen Kokosnuss-Mandel Sahne Soße</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Biryani -->
+      <div class="menu-category" id="cat-biryani">
+        <h3>Biryani</h3>
+        <p class="menu-category-desc">Alle Biryani's mit gebratenem Basmatireis, Trockenfrüchten und Joghurt</p>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Biryani - Vegetarian</h4><span class="price">14,00 €</span>
+            </div>
+            <p>Verschiedenes Gemüse</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Biryani - Chicken</h4><span class="price">15,00 €</span>
+            </div>
+            <p>Hähnchenbrustfilet</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Biryani - Lamb</h4><span class="price">17,00 €</span>
+            </div>
+            <p>Zartes Lammfleisch</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Biryani - Prawns</h4><span class="price">18,00 €</span>
+            </div>
+            <p>Garnelen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Biryani - Mix Non Veg</h4><span class="price">18,00 €</span>
+            </div>
+            <p>Hähnchen, Lamm und Garnelen</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vegan -->
+      <div class="menu-category" id="cat-vegan">
+        <h3>Vegane Gerichte</h3>
+        <p class="menu-category-desc">Alle Gerichte werden mit Basmatireis serviert</p>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Vegane Gerichte - Mixed Vegetable</h4><span class="price">13,00 €</span>
+            </div>
+            <p>gemischtes Gemüse in pikant gewürzter Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Channa Masala</h4><span class="price">13,00 €</span>
+            </div>
+            <p>Kichererbsen mit Zwiebeln, Tomaten in würziger Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Aloo Gobi</h4><span class="price">13,00 €</span>
+            </div>
+            <p>Blumenkohl und Kartoffeln gebraten mit Tomaten-Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Bengan Baji</h4><span class="price">13,00 €</span>
+            </div>
+            <p>Aubergine mit Tomaten-Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Daal</h4><span class="price">13,00 €</span>
+            </div>
+            <p>gelbe Linsen nach indischer Art mit Ingwer und Knoblauch gekocht</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vegetarisch -->
+      <div class="menu-category" id="cat-vegetarisch">
+        <h3>Vegetarische Gerichte</h3>
+        <p class="menu-category-desc">Alle Gerichte werden mit Basmatireis serviert</p>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Vegetarische Gerichte - Mixed Vegetable</h4><span class="price">13,00 €</span>
+            </div>
+            <p>gemischtes Gemüse in einer pikanten Currysoße gebraten mit Sahne</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Vegetarian Korma</h4><span class="price">13,50 €</span>
+            </div>
+            <p>gemischtes Gemüse mit Kokos, Mandeln, Cashewkernen und Rosinen in einer süßlichen Curry-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Mango Mix Vegetable</h4><span class="price">13,50 €</span>
+            </div>
+            <p>gemischtes Gemüse nach indischer Art in einer Mango-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Paneer Kofta</h4><span class="price">14,00 €</span>
+            </div>
+            <p>hausgemachte Bällchen mit einer Füllung aus Kartoffeln, indischem Weichkäse und Cashewkernen in einer
+              würzigen Curry-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Matter Paneer</h4><span class="price">13,00 €</span>
+            </div>
+            <p>indischer Weichkäse mit Erbsen in einer würzigen Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Paneer Mango</h4><span class="price">13,00 €</span>
+            </div>
+            <p>indischer Weichkäse in einer Mango-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Palak Paneer</h4><span class="price">13,00 €</span>
+            </div>
+            <p>indischer Weichkäse mit Spinat in einer Curry-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Paneer Korma</h4><span class="price">13,50 €</span>
+            </div>
+            <p>indischer Weichkäse mit Mandeln, Kokos, Cashewkernen und Rosinen in einer süßlichen Curry-Sahnesoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Paneer Karai</h4><span class="price">13,50 €</span>
+            </div>
+            <p>indischer Weichkäse angebraten mit Tomaten, Paprika und Zwiebeln</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chili Paneer</h4><span class="price">14,00 €</span>
+            </div>
+            <p>indischer Weichkäse mit Paprika, Zwiebeln und Tomaten in einer Sojasoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Paneer Tikka Masala</h4><span class="price">14,00 €</span>
+            </div>
+            <p>indischer Weichkäse in einer Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Daal Makhni</h4><span class="price">13,00 €</span>
+            </div>
+            <p>indische schwarze Linsen mit Tomaten und Zwiebeln in Currysoße</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Malai Kofta</h4><span class="price">14,50 €</span>
+            </div>
+            <p>hausgemachte Bällchen mit einer Füllung aus Kartoffeln, indischem Weichkäse und Cashewkernen in einer
+              Curry-Sahnesoße</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brot -->
+      <div class="menu-category" id="cat-brot">
+        <h3>Brot aus dem Tandoor Ofen</h3>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Naan</h4><span class="price">3,00 €</span>
+            </div>
+            <p>indisches Brot aus Weizenmehl</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Butter Naan</h4><span class="price">3,50 €</span>
+            </div>
+            <p>indisches Brot aus Weizenmehl mit Butter verfeinert</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Garlic Naan</h4><span class="price">4,00 €</span>
+            </div>
+            <p>indisches Brot aus Weizenmehl mit Knoblauch verfeinert</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Aloo Parantha</h4><span class="price">4,50 €</span>
+            </div>
+            <p>Brot aus Weizenmehl mit einer Kartoffelfüllung</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Paneer Parantha</h4><span class="price">4,50 €</span>
+            </div>
+            <p>Brot aus Weizenmehl mit einer Füllung aus indischem Weichkäse</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Keema Naan</h4><span class="price">5,00 €</span>
+            </div>
+            <p>indisches Brot aus Weizenmehl mit einer Füllung von Lammhackfleisch</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Cheese Naan</h4><span class="price">5,00 €</span>
+            </div>
+            <p>indisches Brot aus Weizenmehl mit einer Käsefüllung</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chili Naan</h4><span class="price">4,00 €</span>
+            </div>
+            <p>indisches Brot aus Weizenmehl mit Chilis und Koriander im Tandoor gebacken</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beilagen -->
+      <div class="menu-category" id="cat-beilagen">
+        <h3>Beilagen</h3>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Basmati Rice</h4><span class="price">3,50 €</span>
+            </div>
+            <p></p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Raita Plain</h4><span class="price">3,00 €</span>
+            </div>
+            <p>einfacher Joghurt mit indischen Gewürzen</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Raita Mix</h4><span class="price">4,00 €</span>
+            </div>
+            <p>Joghurt mit Tomaten, Gurken und Zwiebeln</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kinder -->
+      <div class="menu-category" id="cat-kinder">
+        <h3>Kinder-Gerichte</h3>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Chicken Nuggets</h4><span class="price">7,00 €</span>
+            </div>
+            <p>Mit Pommes</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Cheese Nuggets</h4><span class="price">7,00 €</span>
+            </div>
+            <p>Mit Pommes</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-category" id="cat-desserts">
+        <h3>Desserts</h3>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Mango Kulfi</h4><span class="price">4,80 €</span>
+            </div>
+            <p>indisches Eis mit Mangogeschmack</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Pista Kulfi</h4><span class="price">4,80 €</span>
+            </div>
+            <p>indisches Eis mit Pistaziengeschmack</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Welcome India Kulfi</h4><span class="price">4,80 €</span>
+            </div>
+            <p>2 Sorten indisches Eis</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lassis -->
+      <div class="menu-category" id="cat-lassis">
+        <h3>Hausgemachte Lassis</h3>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Mango Lassi 0,3l</h4><span class="price">4,50 €</span>
+            </div>
+            <p>Indisches Joghurt-Lassi mit Mango</p>
+          </div>
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Jeera Lassi 0,3l</h4><span class="price">4,50 €</span>
+            </div>
+            <p>Indisches Joghurt-Lassi mit Minze und Kreuzkümmel</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Getränke -->
+      <div class="menu-category" id="cat-getraenke">
+        <h3>Alkoholfreie Getränke</h3>
+        <div class="menu-list">
+          <div class="menu-list-item">
+            <div class="menu-item-header">
+              <h4>Coca-Cola 1,0l (MEHRWEG)</h4><span class="price">5,35 €</span>
+            </div>
+            <p>Coca-Cola steht für einzigartigen Geschmack, Erfrischung und Momente voller Lebensfreude. Die 1,0l PET
+              Mehrwegflasche für die perfekte Erfrischung für jeden Tag - allein oder zu zweit. zzgl. Pfand (0,15 €),
+              1l, 5,35 €/1l, Enthält Koffein (10mg/100ml)</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="ueber-uns" class="about fade-in-section">
+    <div class="container about-content">
+      <div class="about-text">
+        <h2 class="section-title" style="text-align: left;">Unsere Geschichte</h2>
+        <p>Willkommen bei <strong>Welcome India</strong>, Ihrem Stück Indien mitten in Wittlich. Unsere Leidenschaft ist
+          es, die vielfältige und farbenfrohe Esskultur Indiens in die Region zu bringen.</p>
+        <p>Seit unserer Gründung legen wir größten Wert auf Authentizität. Unsere erfahrenen Köche stammen aus
+          verschiedenen Regionen Indiens und bereiten jedes Gericht nach jahrhundertealten Familienrezepten zu.</p>
+        <p>Wir verwenden ausschließlich sorgfältig ausgewählte, frische Zutaten und unsere eigenen Gewürzmischungen, um
+          Ihnen ein unvergessliches kulinarisches Erlebnis zu bieten. Ob mild, pikant oder feurig scharf – bei uns
+          findet jeder Gaumen sein Glück.</p>
+        <p>Treten Sie ein und lassen Sie sich von uns auf eine geschmackliche Reise durch Indien entführen!</p>
+      </div>
+      <div class="about-img">
+        <img
+          src="https://images.unsplash.com/photo-1552566626-52f8b828add9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+          alt="Restaurant Interieur">
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="galerie" class="fade-in-section">
+    <div class="container">
+      <h2 class="section-title">Impressionen</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img
+            src="https://images.unsplash.com/photo-1514326640560-7d063ef2aed5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+            alt="Authentic Indian Dish">
+          <div class="gallery-overlay"><svg viewBox="0 0 24 24">
+              <path
+                d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+            </svg></div>
+        </div>
+        <div class="gallery-item"><img
+            src="https://images.unsplash.com/photo-1626779815858-6902263bba30?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+            alt="Naan Bread and Curry">
+          <div class="gallery-overlay"><svg viewBox="0 0 24 24">
+              <path
+                d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+            </svg></div>
+        </div>
+        <div class="gallery-item"><img
+            src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+            alt="Indian Spices">
+          <div class="gallery-overlay"><svg viewBox="0 0 24 24">
+              <path
+                d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+            </svg></div>
+        </div>
+        <div class="gallery-item"><img
+            src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+            alt="Healthy Indian Meal">
+          <div class="gallery-overlay"><svg viewBox="0 0 24 24">
+              <path
+                d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+            </svg></div>
+        </div>
+        <div class="gallery-item"><img
+            src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+            alt="Restaurant Setting">
+          <div class="gallery-overlay"><svg viewBox="0 0 24 24">
+              <path
+                d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+            </svg></div>
+        </div>
+        <div class="gallery-item"><img
+            src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+            alt="Dessert Plate">
+          <div class="gallery-overlay"><svg viewBox="0 0 24 24">
+              <path
+                d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+            </svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation & Contact Section -->
+  <section id="reservierung" class="contact-reservation fade-in-section">
+    <div class="container contact-grid">
+      <div id="kontakt" class="contact-info">
+        <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Kontakt & Anfahrt</h2>
+        <div class="info-item">
+          <div class="info-icon"><svg viewBox="0 0 24 24">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+            </svg></div>
+          <div><strong>Adresse</strong><br>Welcome India<br>Himmeroder Str 31<br>54516 Wittlich</div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><svg viewBox="0 0 24 24">
+              <path
+                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+            </svg></div>
+          <div><strong>Telefon</strong><br><a href="tel:065719009044">06571 9009044</a></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><svg viewBox="0 0 24 24">
+              <path
+                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg></div>
+          <div><strong>E-Mail</strong><br><a
+              href="mailto:info@welcome-india-wittlich.de">info@welcome-india-wittlich.de</a></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><svg viewBox="0 0 24 24">
+              <path
+                d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+            </svg></div>
+          <div><strong>Öffnungszeiten</strong><br>Mo–So: 12:00 – 14:30 Uhr<br>und 17:30 – 22:30 Uhr</div>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2550.088616186835!2d6.886361515664183!3d49.98642197941517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479577c2f6d2fdb7%3A0x8f7a934336c1e197!2sWelcome%20India!5e0!3m2!1sde!2sde!4v1715777800000!5m2!1sde!2sde"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <a href="#" class="logo footer-logo" style="color: var(--clr-ivory);"><svg viewBox="0 0 24 24"
+          style="fill: var(--clr-gold);">
+          <path
+            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z" />
+        </svg>Welcome India</a>
+      <div class="footer-links"><a href="#home">Startseite</a><a href="#speisekarte">Speisekarte</a><a
+          href="#ueber-uns">Über uns</a><a href="#">Impressum</a><a
+          href="#">Datenschutz</a></div>
+      <div class="social-links">
+        <a href="https://www.facebook.com/p/Welcome-India-61570623136055/" aria-label="Facebook"><svg viewBox="0 0 24 24">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99h-2.54V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.45h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12c0-5.52-4.48-10-10-10z" />
+          </svg></a>
+        <a href="https://www.instagram.com/welcomeindia4477" aria-label="Instagram"><svg viewBox="0 0 24 24">
+            <path
+              d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.05-.41-2.22C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41 1.27-.06 1.65-.07 4.85-.07m0-2.16C8.74 0 8.33.01 7.05.07 5.77.13 4.89.33 4.14.62c-.78.3-1.44.73-2.1 1.39-.66.66-1.09 1.32-1.39 2.1-.29.75-.49 1.63-.55 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.16.55 2.91.3.78.73 1.44 1.39 2.1.66.66 1.32 1.09 2.1 1.39.75.29 1.63.49 2.91.55 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c1.28-.06 2.16-.26 2.91-.55.78-.3 1.44-.73 2.1-1.39.66-.66 1.09-1.32 1.39-2.1.29-.75.49-1.63.55-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.28-.26-2.16-.55-2.91-.3-.78-.73-1.44-1.39-2.1-.66-.66-1.32-1.09-2.1-1.39-.75-.29-1.63-.49-2.91-.55C15.67.01 15.26 0 12 0zm0 5.84c-3.4 0-6.16 2.76-6.16 6.16s2.76 6.16 6.16 6.16 6.16-2.76 6.16-6.16-2.76-6.16-6.16-6.16zm0 10.16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm6.4-8.6c-.53 0-.96-.43-.96-.96s.43-.96.96-.96.96.43.96.96-.43.96-.96.96z" />
+          </svg></a>
+      </div>
+    </div>
+    <div class="copyright">&copy; 2024 Welcome India Wittlich. Alle Rechte vorbehalten.</div>
+  </footer>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('nav-active');
+      hamburger.textContent = navLinks.classList.contains('nav-active') ? '✕' : '☰';
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => { navLinks.classList.remove('nav-active'); hamburger.textContent = '☰'; });
+    });
+    const faders = document.querySelectorAll('.fade-in-section');
+    const appearOptions = { threshold: 0.15, rootMargin: "0px 0px -50px 0px" };
+    const appearOnScroll = new IntersectionObserver(function (entries, observer) {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+      });
+    }, appearOptions);
+    faders.forEach(fader => appearOnScroll.observe(fader));
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('header');
+      if (window.scrollY > 50) { header.style.padding = '0.5rem 0'; header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)'; }
+      else { header.style.padding = '1rem 0'; header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.05)'; }
+    });
+  </script>
+</body>
+
+</html>
