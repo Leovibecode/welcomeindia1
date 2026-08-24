@@ -13,6 +13,7 @@ attentionize/
 ├── datenschutz.html  Datenschutzerklärung (Gerüst, siehe unten)
 ├── styles.css        Komplettes Design-System
 ├── main.js           Interaktion und Animation
+├── assets/           Wortmarke, Favicon, Social-Bild
 ├── fonts/            Inter Tight (variabel) + Instrument Serif, lokal
 └── vendor/           GSAP, ScrollTrigger, Lenis, SplitType
 ```
@@ -30,6 +31,22 @@ npm run dev        # http://localhost:8080
 npm install
 npm run vendor     # kopiert die Dist-Dateien nach vendor/ und fonts/
 ```
+
+## Logo
+
+Aus der gelieferten Wortmarke sind zwei freigestellte Fassungen abgeleitet — transparenter
+Hintergrund, exakt in den Markenfarben, damit sie auf jedem Untergrund sitzt:
+
+| Datei | Verwendung |
+| --- | --- |
+| `assets/attentionize-ink.png` | helle Flächen (Kopfzeile, Rechtsseiten) |
+| `assets/attentionize-paper.png` | dunkle Flächen (Fußzeile, offenes Menü, Vorspann, großer Schriftzug) |
+| `assets/favicon.png`, `assets/apple-touch-icon.png` | Browser-Tab und Homescreen, aufgebaut auf dem „a“ |
+| `assets/og-image.png` | Vorschaubild beim Teilen (1200 × 630) |
+
+Beide Fassungen zeigen die Variante **mit Stern**, damit die Marke auf hellem und dunklem
+Grund identisch auftritt. Soll auf hellem Grund die schlichte Fassung ohne Stern stehen,
+genügt der Austausch von `assets/attentionize-ink.png`.
 
 ## Design-Prinzipien
 

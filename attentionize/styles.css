@@ -251,14 +251,25 @@ button { background: none; border: 0; cursor: pointer; }
   height: 76px;
 }
 .brand {
-  font-size: 1.0625rem;
-  font-weight: 600;
-  letter-spacing: -0.045em;
   display: inline-flex;
-  align-items: baseline;
-  gap: 1px;
+  align-items: center;
+  flex: none;
 }
-.brand__dot { color: var(--accent); }
+.brand__mark {
+  height: 26px;
+  width: auto;
+  display: block;
+}
+.brand__mark--paper { display: none; }
+/* Auf dunklem Grund — Fußzeile und geöffnetes Menü — die helle Fassung */
+.footer .brand__mark--ink,
+body.menu-open .brand__mark--ink { display: none; }
+.footer .brand__mark--paper,
+body.menu-open .brand__mark--paper { display: block; }
+.footer .brand__mark { height: 28px; }
+@media (max-width: 520px) {
+  .brand__mark { height: 22px; }
+}
 .nav { display: flex; align-items: center; gap: clamp(1.25rem, 2.4vw, 2.5rem); }
 .nav__link {
   font-size: 0.875rem;
@@ -781,7 +792,7 @@ body.menu-open .menu__link {
   padding-block: clamp(1rem, 2vw, 2.5rem);
   user-select: none;
 }
-.footer__wordmark svg { width: 100%; height: auto; display: block; }
+.footer__wordmark img { width: 100%; height: auto; display: block; opacity: 0.09; }
 .to-top { display: inline-flex; align-items: center; gap: 0.5rem; }
 
 /* --------------------------------------------------------------- Preloader */
@@ -798,7 +809,8 @@ body.menu-open .menu__link {
   will-change: transform;
 }
 .preloader__num { font-size: clamp(3rem, 12vw, 8rem); line-height: 0.85; letter-spacing: -0.05em; font-weight: 500; font-variant-numeric: tabular-nums; }
-.preloader__label { font-size: 0.6875rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted-inv); }
+.preloader__mark { height: 24px; width: auto; opacity: 0.9; }
+@media (max-width: 520px) { .preloader__mark { height: 18px; } }
 body.is-loading { overflow: hidden; }
 
 /* --------------------------------------------------------------- Anim base */
@@ -886,4 +898,3 @@ body.menu-open .header {
   border-bottom-color: transparent;
   transform: none;
 }
-body.menu-open .brand { color: var(--paper); }
